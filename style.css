@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+#gameContainer{
+    position: relative;
+    height:100vh;
+    width: 100vw;
+    background-size: cover; 
+    background-repeat: no-repeat;
+    background-position: center;
+
+    overflow: hidden;
+    border: 1px solid black;
+    margin:0 auto;
+}
+#bird{
+    height: 50px;
+    width:70px;
+    background-image: url('bird1.png'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    
+    position: absolute;
+    top:45%;
+    left:20%;
+    z-index: 2;
+}
+.pipe{
+    position: fixed;
+    height: 70vh;
+    width: 6vw;
+    
+    background-image: url('block.png');
+    background-repeat: repeat-y;
+    
+    background-size: 6vw 6vw; 
+    background-position: left bottom; 
+    overflow: hidden; 
+}
+
+#scoreValue {
+    position: absolute;
+    top: 5vh;
+    width: 100vw;
+    text-align: center;
+    font-size: 8vw;
+    color: white;
+    text-shadow: 2px 2px 4px #000000;
+    z-index: 5;
+}
+
+.message{
+    height: 40vh;
+    width: 40vw;
+    background-color: grey;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    padding: 20px;
+    z-index: 10;
+}
+#text{
+    width:100%;
+    text-align: center;
+    color: aliceblue;
+    margin-bottom: 15px;
+}
+
+#birdSelector {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.bird-option {
+    width: 60px;
+    height: 45px;
+    cursor: pointer;
+    opacity: 0.7;
+    border: 3px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.bird-option.selected {
+    opacity: 1.0;
+    border: 3px solid yellow;
+    border-radius: 5px;
+}
+
+#startButton {
+    padding: 10px 20px;
+    font-size: 1.2em;
+}
+
+.hidden{
+    visibility: hidden;
+}
